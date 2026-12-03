@@ -6,7 +6,7 @@ ChronoMind AI is an AI-powered study planning assistant that helps students orga
 
 ## Features
 
-- 📄 OCR-based document extraction
+- 📄 OCR-based document extractio n
 - 🤖 AI-powered study planning
 - 📅 Google Calendar integration
 - 🔄 Dynamic schedule replanning
